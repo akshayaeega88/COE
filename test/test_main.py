@@ -1,3 +1,4 @@
+
 from main import perform_prediction
 
 
@@ -10,4 +11,3 @@ def test_prediction():
     assert "prediction" in result
     assert "confidence" in result
     assert "probabilities" in result
-
